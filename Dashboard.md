@@ -13,5 +13,5 @@ date:时间参数(列出该时间之前的所有待提醒信息,必填)<br/>
 <br/>
 删除提醒:<br/>
 `http://localhost:8080/admin/remind/delete?id=1000000`<br/>
-id:提醒编号(必填)<br/>
+id:提醒记录编号(必填)<br/>
 <br/>
