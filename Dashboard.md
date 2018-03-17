@@ -4,3 +4,6 @@
 统计本月用户数量:<br/>
 `http://localhost:8080/admin/user/countMonth`<br/>
 <br/>
+统计本月预计佣金:<br/>
+`http://localhost:8080/admin/dashboard/getMonthExpectAmount`<br/>
+<br/>
