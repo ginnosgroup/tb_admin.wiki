@@ -9,7 +9,7 @@
 <br/>
 查询待提醒列表:<br/>
 `http://localhost:8080/admin/remind/listByDate?date=1506457105277`<br/>
-date:时间参数(列出该时间之前的所有待提醒信息,必填)<br/>
+date:时间参数(列出该时间之前的所有待提醒记录,必填)<br/>
 <br/>
 删除提醒:<br/>
 `http://localhost:8080/admin/remind/delete?id=1000000`<br/>
