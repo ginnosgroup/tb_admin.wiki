@@ -15,3 +15,7 @@ date:时间参数(列出该时间之前的所有待提醒记录,必填)<br/>
 `http://localhost:8080/admin/remind/delete?id=1000000`<br/>
 id:提醒记录编号(必填)<br/>
 <br/>
+通过SchoolBrokerageSaId删除提醒(不再就读):<br/>
+`http://localhost:8080/admin/remind/deleteRemindBySchoolBrokerageSaId?schoolBrokerageSaId=1000000`<br/>
+schoolBrokerageSaId:SchoolBrokerageSaId(必填)<br/>
+<br/>
