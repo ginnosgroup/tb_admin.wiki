@@ -24,3 +24,15 @@ pageSize:每页显示行数(必填)<br/>
 `http://localhost:8080/admin/remind/deleteRemindBySchoolBrokerageSaId?schoolBrokerageSaId=1000000`<br/>
 schoolBrokerageSaId:SchoolBrokerageSaId(必填)<br/>
 <br/>
+<hr/>
+创建(签证类)提醒:<br/>
+`curl -X POST -d 'remindDate=1506457105277&visaId=1' "http://localhost:8080/admin/visaRemind/add"`<br/>
+<br/>
+查询(签证类)待提醒列表:<br/>
+`http://localhost:8080/admin/visaRemind/listByDate?date=1516457105277`<br/>
+date:时间参数(列出该时间之前的所有待提醒记录,必填)<br/>
+<br/>
+通过VisaId删除提醒:<br/>
+`http://localhost:8080/admin/visaRemind/deleteRemindByVisaId?visaId=1`<br/>
+visaId:visaId(必填)<br/>
+<br/>
