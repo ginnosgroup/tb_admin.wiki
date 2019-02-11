@@ -36,3 +36,14 @@ date:时间参数(列出该时间之前的所有待提醒记录,必填)<br/>
 `http://localhost:8080/admin/visaRemind/deleteRemindByVisaId?visaId=1`<br/>
 visaId:visaId(必填)<br/>
 <br/>
+创建(提前扣佣类)提醒:<br/>
+`curl -X POST -d 'remindDate=1506457105277&brokerageSaId=1' "http://localhost:8080/admin/brokerageSaRemind/add"`<br/>
+<br/>
+查询(提前扣佣类)待提醒列表:<br/>
+`http://localhost:8080/admin/brokerageSaRemind/listByDate?date=1516457105277`<br/>
+date:时间参数(列出该时间之前的所有待提醒记录,必填)<br/>
+<br/>
+通过BrokerageSaId删除提醒:<br/>
+`http://localhost:8080/admin/brokerageSaRemind/deleteRemindByBrokerageSaId?brokerageSaId=1`<br/>
+brokerageSaId:BrokerageSaId(必填)<br/>
+<br/>
