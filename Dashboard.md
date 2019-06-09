@@ -47,3 +47,8 @@ date:时间参数(列出该时间之前的所有待提醒记录,必填)<br/>
 `http://localhost:8080/admin/brokerageSaRemind/deleteRemindByBrokerageSaId?brokerageSaId=1`<br/>
 brokerageSaId:BrokerageSaId(必填)<br/>
 <br/>
+修改提醒状态:<br/>
+`curl -X POST -d 'id=1&state=DISABLED' "http://localhost:8080/admin/remind/updateStateById"`<br/>
+id:提醒编号(必填)<br/>
+state:提醒状态(必填,ENABLED:显示,DISABLED:不显示)
+<br/>
