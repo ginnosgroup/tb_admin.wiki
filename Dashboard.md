@@ -10,6 +10,7 @@
 查询待提醒列表:<br/>
 `http://localhost:8080/admin/remind/listByDate?date=1506457105277`<br/>
 date:时间参数(列出该时间之前的所有待提醒记录,必填)<br/>
+adviserId:顾问编号(可选,默认为当前登录的顾问)<br/>
 <br/>
 删除提醒:<br/>
 `http://localhost:8080/admin/remind/delete?id=1000000`<br/>
@@ -31,6 +32,7 @@ schoolBrokerageSaId:SchoolBrokerageSaId(必填)<br/>
 查询(签证类)待提醒列表:<br/>
 `http://localhost:8080/admin/visaRemind/listByDate?date=1516457105277`<br/>
 date:时间参数(列出该时间之前的所有待提醒记录,必填)<br/>
+adviserId:顾问编号(可选,默认为当前登录的顾问)<br/>
 <br/>
 通过VisaId删除提醒:<br/>
 `http://localhost:8080/admin/visaRemind/deleteRemindByVisaId?visaId=1`<br/>
@@ -42,6 +44,7 @@ visaId:visaId(必填)<br/>
 查询(提前扣佣类)待提醒列表:<br/>
 `http://localhost:8080/admin/brokerageSaRemind/listByDate?date=1516457105277`<br/>
 date:时间参数(列出该时间之前的所有待提醒记录,必填)<br/>
+adviserId:顾问编号(可选,默认为当前登录的顾问)<br/>
 <br/>
 通过BrokerageSaId删除提醒:<br/>
 `http://localhost:8080/admin/brokerageSaRemind/deleteRemindByBrokerageSaId?brokerageSaId=1`<br/>
