@@ -7,6 +7,9 @@
 统计本月预计佣金:<br/>
 `http://localhost:8080/admin/dashboard/getMonthExpectAmount`<br/>
 <br/>
+统计本月待申请月奖订单:<br/>
+`http://localhost:8080/admin/dashboard/listThisMonthCommissionOrder`<br/>
+<br/>
 查询待提醒列表:<br/>
 `http://localhost:8080/admin/remind/listByDate?date=1506457105277`<br/>
 date:时间参数(列出该时间之前的所有待提醒记录,必填)<br/>
