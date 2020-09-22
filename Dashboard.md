@@ -56,7 +56,7 @@ brokerageSaId:BrokerageSaId(必填)<br/>
 修改提醒状态:<br/>
 `curl -X POST -d 'id=1&state=DISABLED' "http://localhost:8080/admin/remind/updateStateById"`<br/>
 id:提醒编号(必填)<br/>
-state:提醒状态(必填,ENABLED:显示,DISABLED:不显示)
+state:提醒状态(必填,ENABLED:显示,DISABLED:不显示)<br/>
 <br/>
 *签证列表时间倒序排列:<br/>
 `http://localhost:8888/admin/visaRemind/listVisaRemindDateDesc`<br/>
