@@ -58,7 +58,3 @@ brokerageSaId:BrokerageSaId(必填)<br/>
 id:提醒编号(必填)<br/>
 state:提醒状态(必填,ENABLED:显示,DISABLED:不显示)
 <br/>
-*签证列表时间倒序排列:<br/>
-`http://localhost:8888/admin/visaRemind/listVisaRemindDateDesc`<br/>
-adviserId:顾问编号(可选,默认为当前登录的顾问)<br/>
-<br/>
