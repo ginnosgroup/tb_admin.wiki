@@ -14,3 +14,15 @@ colour:颜色编码<br/>
 `http://45.77.232.197:8080/admin/officialTag/deleteOfficialTag?id=1`<br/>
 id:编号(必填)<br/>
 <br/>
+<hr/>
+<br/>
+服务订单添加Tag:<br/>
+`curl -X POST -d 'id=1&serviceOrderId=1' "http://45.77.232.197:8080/admin/officialTag/addServiceOrderOfficialTag"`
+id:Tag编号(必填)<br/>
+serviceOrderId:服务订单编号(必填)<br/>
+<br/>
+服务订单添加Tag:<br/>
+`http://45.77.232.197:8080/admin/officialTag/deleteServiceOrderOfficialTagById?id=1&serviceOrderId=1`<br/>
+id:Tag编号(必填)<br/>
+serviceOrderId:服务订单编号(必填)<br/>
+<br/>
