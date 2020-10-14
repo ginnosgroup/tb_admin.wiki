@@ -24,6 +24,11 @@ id:编号(必填)<br/>
 id:Tag编号(必填)<br/>
 serviceOrderId:服务订单编号(必填)<br/>
 <br/>
+服务订单修改Tag:<br/>
+`curl -X POST -d 'id=1&serviceOrderId=1' "http://45.77.232.197:8080/admin/officialTag/updateServiceOrderOfficialTag"`<br/>
+id:Tag编号(必填)<br/>
+serviceOrderId:服务订单编号(必填)<br/>
+<br/>
 服务订单删除Tag:<br/>
 `http://45.77.232.197:8080/admin/officialTag/deleteServiceOrderOfficialTagById?id=1&serviceOrderId=1`<br/>
 id:Tag编号(必填)<br/>
