@@ -32,9 +32,28 @@ add ServiceFee Tax invoice 选择company<br>
 
 新增ServiceFee Tax invoce 返回数据<br>
 `http://localhost:8080/admin/invoice/addServicefee?company=Compass Education and Migration Pty Ltd&branch=ADE` <br>
-company(必填，公司名字 )
-branch（必填 ，地区名字）
+company:公司名字 (必填)<br>
+branch:地区名字 （必填）<br>
+<br>
 
+add servicefee invoice 关联订单<br>
+`http://localhost:8080/admin/invoice/relationVisaOrder?idList=1000039,1000042&invoiceNo=20201001M` <br>
+idList:需要关联的佣金订单id字符串,逗号隔开（必填）<br>
+20201001M: 用来关联的invoice_no (必填) <br>
+<br>
+<br>
+
+
+
+
+add school 选择company <br>
+`http://localhost:8080/admin/invoice/selectCompanySC`<br>
+<br>
+
+add School Tax invoice  返回数据<br>
+`http://localhost:8080/admin/invoice/addSchool?company=Compass Education and Migration Pty Ltd&branch=BNE`<br>
+company:公司名字 （必填）<br>
+branch:地区 （必填）<br>
 
 
 
