@@ -54,7 +54,14 @@ add School Tax invoice  返回数据<br>
 `http://localhost:8080/admin/invoice/addSchool?company=Compass Education and Migration Pty Ltd&branch=BNE`<br>
 company:公司名字 （必填）<br>
 branch:地区 （必填）<br>
+<br>
 
+add school invoice 关联订单<br>
+`http://localhost:8080/admin/invoice/relationCommissionOrder?idList=1,2,3&invoiceNo=20201001M` <br>
+idList:需要关联的订单id,字符串,逗号隔开（必填）<br>
+20201001M: 用来关联的invoice_no (必填) <br>
+<br>
+<br>
 
 
 
