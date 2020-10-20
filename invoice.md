@@ -8,8 +8,27 @@ branch（地区，可选）<br>
 order_no(佣金订单编号，可选)<br>
 pageNum（必填,当前页数）<br>
 pageSize（必填 ）<br>
+<br>
 
 cancel Tax invoice no<br>
 `http://localhost:8080/admin/invoice/updateState?invoiceNo=20201001S&invoiceIds=SF1`<br>
-invoiceNo(必填 invoice_no)《br》
+invoiceNo(必填 invoice_no)<br>
 invoiceIds(必填 发票编号)<br>
+<br>
+
+查看Tax invoice<br>
+`http://localhost:8080/admin/invoice/selectInvoiecByNo?invoiceNo=20201001S&invoiceIds=SC1`<br>
+invoiceNo(必填 invoice_no)<br>
+invoiceIds(必填 发票编号)<br>
+
+
+
+
+
+
+
+
+
+
+
+
