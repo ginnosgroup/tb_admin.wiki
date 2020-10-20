@@ -20,7 +20,20 @@ invoiceIds(必填 发票编号)<br>
 `http://localhost:8080/admin/invoice/selectInvoiecByNo?invoiceNo=20201001S&invoiceIds=SC1`<br>
 invoiceNo(必填 invoice_no)<br>
 invoiceIds(必填 发票编号)<br>
+<br>
 
+选择地区<br>
+`http://localhost:8080/admin/invoice/selectAddress`<br>
+<br>
+
+add ServiceFee Tax invoice 选择company<br>
+`http://localhost:8080/admin/invoice/selectCompanySF`<br>
+<br>
+
+新增ServiceFee Tax invoce 返回数据<br>
+`http://localhost:8080/admin/invoice/addServicefee?company=Compass Education and Migration Pty Ltd&branch=ADE` <br>
+company(必填，公司名字 )
+branch（必填 ，地区名字）
 
 
 
