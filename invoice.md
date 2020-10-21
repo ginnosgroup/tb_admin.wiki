@@ -50,6 +50,13 @@ add school 选择company <br>
 `http://localhost:8080/admin/invoice/selectCompanySC`<br>
 <br>
 
+bill to company<br>
+`http://localhost:8080/admin/invoice/addBillTo?company=abc&abn=123456&address=nanhu`<br>
+company: 公司名字 （必填）<br>
+abn: abn(必填)<br>
+address: 地址<br>
+<br>
+
 add School Tax invoice  返回数据<br>
 `http://localhost:8080/admin/invoice/addSchool?company=Compass Education and Migration Pty Ltd&branch=BNE`<br>
 company:公司名字 （必填）<br>
