@@ -11,38 +11,39 @@ pageSize（必填 ）<br>
 <br>
 
 cancel Tax invoice no<br>
-`http://localhost:8080/admin/invoice/updateState?invoiceNo=20201001S&invoiceIds=SF1`<br>
+`POST` `http://localhost:8080/admin/invoice/updateState?invoiceNo=20201001S&invoiceIds=SF1`<br>
 invoiceNo(必填 invoice_no)<br>
 invoiceIds(必填 发票编号)<br>
 <br>
 
 查看Tax invoice<br>
-`http://localhost:8080/admin/invoice/selectInvoiecByNo?invoiceNo=20201001S&invoiceIds=SC1`<br>
+`GET`  `http://localhost:8080/admin/invoice/selectInvoiecByNo?invoiceNo=20201001S&invoiceIds=SC1`<br>
 invoiceNo(必填 invoice_no)<br>
 invoiceIds(必填 发票编号)<br>
 <br>
 
 选择地区<br>
-`http://localhost:8080/admin/invoice/selectAddress`<br>
+`GET`  `http://localhost:8080/admin/invoice/selectAddress`<br>
 <br>
 
 add ServiceFee Tax invoice 选择company<br>
-`http://localhost:8080/admin/invoice/selectCompanySF`<br>
+`GET`  `http://localhost:8080/admin/invoice/selectCompanySF`<br>
 <br>
 
 新增ServiceFee Tax invoce 返回数据<br>
-`http://localhost:8080/admin/invoice/addServicefee?company=Compass Education and Migration Pty Ltd&branch=ADE` <br>
+`POST` `http://localhost:8080/admin/invoice/addServicefee?company=Compass Education and Migration Pty Ltd&branch=ADE` <br>
 company:公司名字 (必填)<br>
 branch:地区名字 （必填）<br>
 <br>
 
 add servicefee invoice 关联订单<br>
-`http://localhost:8080/admin/invoice/relationVisaOrder?idList=1000039,1000042&invoiceNo=20201001M` <br>
+`POST`  `http://localhost:8080/admin/invoice/relationVisaOrder?idList=1000039,1000042&invoiceNo=20201001M` <br>
 idList:需要关联的佣金订单id字符串,逗号隔开（必填）<br>
 20201001M: 用来关联的invoice_no (必填) <br>
 <br>
+
 保存servicefee invoice <br>
-`http://localhost:8080/admin/invoice/saveServiceFeeInvoice`<br>
+`POST` `http://localhost:8080/admin/invoice/saveServiceFeeInvoice`<br>
 { <br>
 "invoiceDate": "2020-10-12 14:40:12.0",<br>
 "email": "aa@qq.com",<br>
@@ -75,11 +76,11 @@ idList:需要关联的佣金订单id字符串,逗号隔开（必填）<br>
 
 
 add school 选择company <br>
-`http://localhost:8080/admin/invoice/selectCompanySC`<br>
+`GET`  `http://localhost:8080/admin/invoice/selectCompanySC`<br>
 <br>
 
 add bill to company<br>
-`http://localhost:8080/admin/invoice/addBillTo?company=abc&abn=123456&address=nanhu`<br>
+`POST` `http://localhost:8080/admin/invoice/addBillTo?company=abc&abn=123456&address=nanhu`<br>
 company: 公司名字 （必填）<br>
 abn: abn(必填)<br>
 address: 地址<br>
@@ -92,7 +93,7 @@ branch:地区 （必填）<br>
 <br>
 
 add school invoice 关联订单<br>
-`http://localhost:8080/admin/invoice/relationCommissionOrder?idList=1,2,3&invoiceNo=20201001M` <br>
+`POST`  `http://localhost:8080/admin/invoice/relationCommissionOrder?idList=1,2,3&invoiceNo=20201001M` <br>
 idList:需要关联的订单id,字符串,逗号隔开（必填）<br>
 20201001M: 用来关联的invoice_no (必填) <br>
 <br>
