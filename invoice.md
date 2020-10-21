@@ -87,7 +87,7 @@ address: 地址<br>
 <br>
 
 add School Tax invoice  返回数据<br>
-`http://localhost:8080/admin/invoice/addSchool?company=Compass Education and Migration Pty Ltd&branch=BNE`<br>
+`POST` `http://localhost:8080/admin/invoice/addSchool?company=Compass Education and Migration Pty Ltd&branch=BNE`<br>
 company:公司名字 （必填）<br>
 branch:地区 （必填）<br>
 <br>
