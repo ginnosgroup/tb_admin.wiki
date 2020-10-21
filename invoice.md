@@ -50,7 +50,7 @@ add school 选择company <br>
 `http://localhost:8080/admin/invoice/selectCompanySC`<br>
 <br>
 
-bill to company<br>
+add bill to company<br>
 `http://localhost:8080/admin/invoice/addBillTo?company=abc&abn=123456&address=nanhu`<br>
 company: 公司名字 （必填）<br>
 abn: abn(必填)<br>
