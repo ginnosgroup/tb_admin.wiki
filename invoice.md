@@ -41,8 +41,36 @@ add servicefee invoice 关联订单<br>
 idList:需要关联的佣金订单id字符串,逗号隔开（必填）<br>
 20201001M: 用来关联的invoice_no (必填) <br>
 <br>
-<br>
-
+保存servicefee invoice <br>
+`http://localhost:8080/admin/invoice/saveServiceFeeInvoice`<br>
+{ <br>
+"invoiceDate": "2020-10-12 14:40:12.0",<br>
+"email": "aa@qq.com",<br>
+"company": "def@qq.com",<br>
+"abn": "edf company",<br>
+"address": "123456",<br>
+"tel": "yunnan",<br>
+"invoiceNo": "20201003S",<br>
+"note": "备注",<br>
+"accountname": "1",<br>
+"bsb": "mei",<br>
+"accountno": "1231213",<br>
+"state": "CANCELED",<br>
+"branch": "SYD",<br>
+"descriptionList": [{<br>
+ "id": 3,<br>
+ "description": "ssh",<br>
+ "unitPrice": 12,<br>
+ "quantity": 1,<br>
+ "amount": 12<br>
+ },{<br>
+ "id": 2,<br>
+ "description": "ssh VISA",<br>
+ "unitPrice": 12,<br>
+ "quantity": 1,<br>
+ "amount": 12 }]<br>
+}<br>
+参数都是必须的,
 
 
 
