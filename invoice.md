@@ -79,6 +79,9 @@ add school 选择company <br>
 `GET`  `http://localhost:8080/admin/invoice/selectCompanySC`<br>
 <br>
 
+查询billto 公司<br>
+`GET` `http://localhost:8080/admin/invoice/selectBillTo`
+
 add bill to company<br>
 `POST` `http://localhost:8080/admin/invoice/addBillTo?company=abc&abn=123456&address=nanhu`<br>
 company: 公司名字 （必填）<br>
