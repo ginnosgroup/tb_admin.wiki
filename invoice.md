@@ -32,6 +32,7 @@ invoiceIds(必填 发票编号)<br>
 `GET`  `http://localhost:8080/admin/invoice/selectInvoiecByNo?invoiceNo=20201001S&invoiceIds=SC1`<br>
 invoiceNo(必填 invoice_no)<br>
 invoiceIds(必填 发票编号)<br>
+marketing(可选 值为null或者"" 时为normal，值为marketing时为专属市场)<br>
 <br>
 
 选择地区<br>
