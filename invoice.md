@@ -6,8 +6,20 @@ create_start(开始时间，可选)<br>
 create_end(结束时间,可选)<br>
 branch（地区，可选）<br>
 order_no(佣金订单编号，可选)<br>
+state(可选 为字符串 "" 和normal时为正常，canceled 为CANCELED)<br>
 pageNum（必填,当前页数）<br>
 pageSize（必填 ）<br>
+<br>
+
+count 数量接口:
+`GET``http://localhost:8080/admin/invoice/count` <br>
+invoice_no(可选  invoice_no)<br>
+kind(可选  SC表示 留学  SF表示 签证)<br>
+create_start(开始时间，可选)<br>
+create_end(结束时间,可选)<br>
+branch（地区，可选）<br>
+order_no(佣金订单编号，可选)<br>
+state(可选 为字符串 "" 和normal时为正常，canceled 为CANCELED)<br>
 <br>
 
 cancel Tax invoice no<br>
