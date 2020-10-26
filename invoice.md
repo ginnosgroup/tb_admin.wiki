@@ -11,7 +11,7 @@ pageNum（必填,当前页数）<br>
 pageSize（必填 ）<br>
 <br>
 
-count 数量接口:
+count 数量接口:<br>
 `GET``http://localhost:8080/admin/invoice/count` <br>
 invoice_no(可选  invoice_no)<br>
 kind(可选  SC表示 留学  SF表示 签证)<br>
