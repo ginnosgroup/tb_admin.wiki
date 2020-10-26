@@ -43,7 +43,7 @@ add ServiceFee Tax invoice 选择company<br>
 <br>
 
 新增ServiceFee Tax invoce 返回数据<br>
-`POST` `http://localhost:8080/admin/invoice/addServicefee?company=Compass Education and Migration Pty Ltd&branch=ADE` <br>
+`GET` `http://localhost:8080/admin/invoice/addServicefee?company=Compass Education and Migration Pty Ltd&branch=ADE` <br>
 company:公司名字 (必填)<br>
 branch:地区名字 （必填）<br>
 <br>
