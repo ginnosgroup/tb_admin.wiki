@@ -49,11 +49,6 @@ company:公司名字 (必填)<br>
 branch:地区名字 （必填）<br>
 <br>
 
-add servicefee invoice 关联订单<br>
-`POST`  `http://localhost:8080/admin/invoice/relationVisaOrder?idList=1000039,1000042&invoiceNo=20201001M` <br>
-idList:需要关联的佣金订单id字符串,逗号隔开（必填）<br>
-20201001M: 用来关联的invoice_no (必填) <br>
-<br>
 
 保存servicefee invoice <br>
 `POST` `http://localhost:8080/admin/invoice/saveServiceFeeInvoice`<br>
@@ -71,6 +66,7 @@ idList:需要关联的佣金订单id字符串,逗号隔开（必填）<br>
 "accountno": "1231213",<br>
 "state": "CANCELED",<br>
 "branch": "SYD",<br>
+"idList":"1,2,3",<br>
 "descriptionList": [{<br>
  "id": 3,<br>
  "description": "ssh",<br>
