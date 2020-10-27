@@ -99,19 +99,60 @@ address: 地址<br>
 <br>
 
 add School Tax invoice  返回数据<br>
-`POST` `http://localhost:8080/admin/invoice/addSchool?company=Compass Education and Migration Pty Ltd&branch=BNE`<br>
+`GET` `http://localhost:8080/admin/invoice/addSchool?company=Compass Education and Migration Pty Ltd&branch=BNE`<br>
 company:公司名字 （必填）<br>
 branch:地区 （必填）<br>
 <br>
 
-add school invoice 关联订单<br>
-`POST`  `http://localhost:8080/admin/invoice/relationCommissionOrder?idList=1,2,3&invoiceNo=20201001M` <br>
-idList:需要关联的订单id,字符串,逗号隔开（必填）<br>
-20201001M: 用来关联的invoice_no (必填) <br>
-<br>
-<br>
-
-
+保存school invoice<br>
+`POST` `http://localhost:8080/admin/invoice/saveSchoolInvoice` <br>
+{<br>
+       "invoiceDate": "2020-10-12 00:00:00.0",<br>
+	"email": "def@qq.com",<br>
+	"company": "edf company",<br>
+	"abn": "123456",<br>
+	"address": "yunnan",<br>
+	"tel": "17722667215",<br>
+	"invoiceNo": "20201004S",<br>
+	"note": "mei",<br>
+	"accountname": "def company",<br>
+	"billto_id": 1,<br>
+	"bsb": "222222",<br>
+	"accountno": "333333",<br>
+	"state": "NORMAL",<br>
+	"branch": "SYD",<br>
+	"idList": "1,2,3",<br>
+	"description": [<br>
+		{<br>
+			"id": 1,<br>
+			"studentname": "z",<br>
+			"dob": "2020-1-1",<br>
+			"studentId": 1,<br>
+			"course": "c",<br>
+			"startDate": "2020-10-12",<br>
+			"instalMent": "z",<br>
+			"tuitionFee": 1,<br>
+			"bonus": 1,<br>
+			"commissionrate": 1,<br>
+			"commission": 1,<br>
+			"marketing": 4<br>
+		},
+		{
+			"id": 1,<br>
+			"studentname": "z",<br>
+			"dob": "2020-10-12",<br>
+			"studentId": 1,<br>
+			"course": "z",<br>
+			"startDate": "2020-10-12",<br>
+			"instalMent": "z",<br>
+			"tuitionFee": 1,<br>
+			"bonus": 1,<br>
+			"commissionrate": 1,<br>
+			"commission": 1<br>
+		}<br>
+	]<br>
+}<br>
+都是必需的
 
 
 
