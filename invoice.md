@@ -110,6 +110,7 @@ branch:地区 （必填）<br>
        "invoiceDate": "2020-10-12 00:00:00.0",<br>
 	"email": "def@qq.com",<br>
 	"company": "edf company",<br>
+        "companyId":2,<br>
 	"abn": "123456",<br>
 	"address": "yunnan",<br>
 	"tel": "17722667215",<br>
