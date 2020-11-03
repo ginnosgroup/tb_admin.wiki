@@ -154,9 +154,14 @@ branch:地区 （必填）<br>
 	]<br>
 }<br>
 都是必需的,json字符串传值<br>
-
-
-
+<br>
+<br>
+保存pdf文件<br>
+`http://localhost:8080/admin/invoice/pdfPrint?invoiceNo=20201001S&invoiceIds=SF2`<br>
+invoiceNo (必选，发票号)<br>
+invoiceIds (必选，ids)<br>
+marketing (可选，用来区别，null 和 "" 为normal ，marketing 为 marketing)<br>
+<br>
 
 
 
