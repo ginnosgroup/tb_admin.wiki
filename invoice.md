@@ -168,7 +168,7 @@ branch:地区 （必填）<br>
 		}]<br>
 
 }<br>
-都是必需的,json字符串传值<br>
+都是必需的,json字符串传值, 这是两种都传的情况，只填写一个表的时候，另外一个就为null。比如填写normal的时候，marketing的json字符串就为null。<br>
 <br>
 <br>
 保存pdf文件<br>
