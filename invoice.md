@@ -135,7 +135,6 @@ branch:地区 （必填）<br>
 			"bonus": 1,<br>
 			"commissionrate": 1,<br>
 			"commission": 1,<br>
-			"marketing": 4<br>
 		},
 		{
 			"id": 1,<br>
@@ -161,9 +160,6 @@ branch:地区 （必填）<br>
 			"startDate": "2020-10-12",<br>
 			"instalMent": "z",<br>
 			"tuitionFee": 1,<br>
-			"bonus": 1,<br>
-			"commissionrate": 1,<br>
-			"commission": 1,<br>
 			"marketing": 4<br>
 		}]<br>
 
