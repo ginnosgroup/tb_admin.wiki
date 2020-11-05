@@ -31,8 +31,7 @@ invoiceIds(必填 发票编号)<br>
 查看Tax invoice<br>
 `GET`  `http://localhost:8080/admin/invoice/selectInvoiecByNo?invoiceNo=20201001S&invoiceIds=SC1`<br>
 invoiceNo(必填 invoice_no)<br>
-invoiceIds(必填 发票编号)<br>
-marketing(可选 值为null或者"" 时为normal，值为marketing时为专属市场)<br>
+invoiceIds(必填 发票编号 SC 表示留学 ，SF表示 签证)<br>
 <br>
 
 选择地区<br>
@@ -123,7 +122,7 @@ branch:地区 （必填）<br>
 	"state": "NORMAL",<br>
 	"branch": "SYD",<br>
 	"idList": "1,2,3",<br>
-	"description": [<br>
+	"normal": [<br>
 		{<br>
 			"id": 1,<br>
 			"studentname": "z",<br>
@@ -151,7 +150,23 @@ branch:地区 （必填）<br>
 			"commissionrate": 1,<br>
 			"commission": 1<br>
 		}<br>
-	]<br>
+	],<br>
+      "marketing": [<br>
+		{<br>
+			"id": 1,<br>
+			"studentname": "z",<br>
+			"dob": "2020-1-1",<br>
+			"studentId": 1,<br>
+			"course": "c",<br>
+			"startDate": "2020-10-12",<br>
+			"instalMent": "z",<br>
+			"tuitionFee": 1,<br>
+			"bonus": 1,<br>
+			"commissionrate": 1,<br>
+			"commission": 1,<br>
+			"marketing": 4<br>
+		}]<br>
+
 }<br>
 都是必需的,json字符串传值<br>
 <br>
