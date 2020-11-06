@@ -168,10 +168,9 @@ branch:地区 （必填）<br>
 <br>
 <br>
 保存pdf文件<br>
-`GET``http://localhost:8080/admin/invoice/pdfPrint?invoiceNo=20201001S&invoiceIds=SF2`<br>
+`GET``http://localhost:8080/admin/invoice/pdfPrint?invoiceNo=20201001S&invoiceIds=SF`<br>
 invoiceNo (必选，发票号)<br>
 invoiceIds (必选，ids 为 SF:签证 SC:留学)<br>
-marketing (可选，用来区别，null 和 "" 为normal ，marketing 为 marketing)<br>
 <br>
 
 
