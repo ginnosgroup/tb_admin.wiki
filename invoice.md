@@ -186,6 +186,7 @@ invoiceIds (必选，ids 为 SF:签证 SC:留学)<br>
 	"bsb": "062 759",<br>
 	"accountno": "1034  6855",<br>
 	"branch": "SYD",<br>
+        "idList": "1",<br>
 	"description": [<br>
 		{<br>
 			"id": 1,<br>
