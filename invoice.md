@@ -172,7 +172,37 @@ branch:地区 （必填）<br>
 invoiceNo (必选，发票号)<br>
 invoiceIds (必选，ids 为 SF:签证 SC:留学)<br>
 <br>
-
+更改invoice<br>
+`POST``http://localhost:8080/admin/invoice/update`<br>
+{<br>
+	"email": "account@zhinanzhen.org",<br>
+	"company": "Compass Education and Migration Pty Ltd",<br>
+	"abn": "17 613 203 419",<br>
+	"address": "402/630 George St, Sydney NSW 2000, Australia",<br>
+	"tel": "+61-2-9670 3779",<br>
+	"invoiceNo": "2020111S",<br>
+	"note": "hahah 这是测试",<br>
+	"accountname": "Compass Education and Migration Pty Ltd",<br>
+	"bsb": "062 759",<br>
+	"accountno": "1034  6855",<br>
+	"branch": "SYD",<br>
+	"description": [<br>
+		{<br>
+			"id": 1,<br>
+			"description": "xiugai test",<br>
+			"unitPrice": 12,<br>
+			"quantity": 1,<br>
+			"amount": 12<br>
+		},<br>
+		{<br>
+			"id": 2,<br>
+			"description": "haishi tet",<br>
+			"unitPrice": 12,<br>
+			"quantity": 1,<br>
+			"amount": 12<br>
+		}<br>
+	]<br>
+}<br>
 
 
 
