@@ -174,7 +174,7 @@ invoiceIds (必选，ids 为 SF:签证 SC:留学)<br>
 <br>
 更改invoice<br>
 `POST``http://localhost:8080/admin/invoice/update`<br>
-{<br>
+修改servicefee的:{<br>
 	"email": "account@zhinanzhen.org",<br>
 	"company": "Compass Education and Migration Pty Ltd",<br>
 	"abn": "17 613 203 419",<br>
@@ -200,9 +200,7 @@ invoiceIds (必选，ids 为 SF:签证 SC:留学)<br>
 			"unitPrice": 12,<br>
 			"quantity": 1,<br>
 			"amount": 12<br>
-		}<br>
-	]<br>
-}<br>
+		}   ]   }<br>
 
 
 
