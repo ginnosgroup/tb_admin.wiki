@@ -202,6 +202,51 @@ invoiceIds (必选，ids 为 SF:签证 SC:留学)<br>
 			"quantity": 1,<br>
 			"amount": 12<br>
 		}   ]   }<br>
-
-
+修改school的:{<br>
+{<br>
+	"invoiceDate": "2020-11-17",<br>
+	"email": "account@zhinanzhen.org",<br>
+	"company": "Compass Education and Migration Pty Ltd",<br>
+	"companyId": 1,<br>
+	"abn": "17 613 203 419",<br>
+	"address": "402/630 George St, Sydney NSW 2000, Australia",<br>
+	"tel": "+61-2-9670 3779",<br>
+	"invoiceNo": "2020112M",<br>
+	"note": "ai ya ai test",<br>
+	"accountname": "Compass Education and Migration Pty Ltd",<br>
+	"bsb": "062 759",<br>
+	"accountno": "1034  6855",<br>
+	"billto_id": "1",<br>
+	"branch": "SYD",<br>
+	"idList": "49",<br>
+	"description": [<br>
+		{<br>
+			"id": 1,<br>
+			"studentname": "aiya a test",<br>
+			"dob": "2020-09-01 00:00:00",<br>
+			"studentId": "100012",<br>
+			"course": "Diploma & Elicos",<br>
+			"startDate": "2020-09-30 00:00:00",<br>
+			"instalMent": "2",<br>
+			"tuitionFee": "6000",<br>
+			"commissionrate": "5%",<br>
+			"commission": "400",<br>
+			"bonus": "500"<br>
+		},<br>
+		{<br>
+			"id": 2,<br>
+			"studentname": "aiya a test",<br>
+			"dob": "2020-11-01 00:00:00",<br>
+			"studentId": "100012",<br>
+			"course": "Diploma & Elicos",<br>
+			"startDate": "2020-09-30 00:00:00",<br>
+			"instalMent": "1",<br>
+			"tuitionFee": "6000",<br>
+			"commissionrate": "5%",<br>
+			"commission": "400",<br>
+			"bonus": "500",<br>
+			"marketing": 100<br>
+		}<br>
+	]<br>
+}<br>
 
