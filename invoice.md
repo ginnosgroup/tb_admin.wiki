@@ -59,7 +59,7 @@ branch:地区名字 （必填）<br>
 "address": "123456",<br>
 "tel": "yunnan",<br>
 "invoiceNo": "20201003S",<br>
-"billTo":"abcd",
+*"billTo":"abcd",<br>
 "note": "备注",<br>
 "accountname": "1",<br>
 "bsb": "mei",<br>
