@@ -177,6 +177,8 @@ invoiceIds (必选，ids 为 SF:签证 SC:留学)<br>
 `POST``http://localhost:8080/admin/invoice/update`<br>
 修改servicefee的:{<br>
 	"invoiceNo": "2020111S",<br>
+        *"invoiceDate": "2020-12-2 11:11:11",<br>
+	*"billTo": "bsz",<br>
 	"note": "hahah 这是测试3",<br>
 	"idList": "1",<br>
 	"description": [<br>
