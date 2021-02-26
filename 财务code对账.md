@@ -1,21 +1,25 @@
 上传excel<br>
 `POST` `http://localhost:8080/admin/verify/uploadexcel`<br>
 MultipartFile file(必选)<br>
+*regionId(地区id，必选)<br>
 <br>
 下载excel<br>
 `GET` `http://localhost:8080/admin/verify/down`<br>
 bankDateStart(入账开始时间,可选:19/12/2020)<br>
 bankDateEnd(入账结束时间,可选:19/12/2020)<br>
+*regionId(地区id，可选)<br>
 <br>
 上传的数据count<br>
 `GET` `http://localhost:8080/admin/verify/count`<br>
 bankDateStart(入账开始时间,可选)<br>
 bankDateEnd(入账结束时间,可选)<br>
+*regionId(地区id，可选)<br>
 <br>
 上传的数据list<br>
 `GET` `http://localhost:8080/admin/verify/list`<br>
 bankDateStart(入账开始时间,可选)<br>
 bankDateEnd(入账结束时间,可选)<br>
+*regionId(地区id，可选)<br>
 pageSize(每页显示行数,必选)<br>
 pageNum(页数,必选)<br>
 <br>
