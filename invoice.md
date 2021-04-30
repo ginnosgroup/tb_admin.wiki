@@ -132,6 +132,7 @@ branch:地区 （必填）<br>
 			"course": "c",<br>
 			"startDate": "2020-10-12",<br>
 			"instalMent": "z",<br>
+                        *"nonTuitionFee": 200,<br>
 			"tuitionFee": 1,<br>
 			"bonus": 1,<br>
 			"commissionrate": 1,<br>
