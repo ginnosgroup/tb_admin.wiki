@@ -117,7 +117,7 @@ branch:地区 （必填）<br>
 	"invoiceNo": "20201004S",<br>
 	"note": "mei",<br>
 	"accountname": "def company",<br>
-	*"billto_id": 1,<br>
+	"billto_id": 1,<br>
 	"bsb": "222222",<br>
 	"accountno": "333333",<br>
 	"state": "NORMAL",<br>
@@ -146,6 +146,7 @@ branch:地区 （必填）<br>
 			"course": "z",<br>
 			"startDate": "2020-10-12",<br>
 			"instalMent": "z",<br>
+                        *"nonTuitionFee": 200,<br>
 			"tuitionFee": 1,<br>
 			"bonus": 1,<br>
 			"commissionrate": 1,<br>
@@ -214,6 +215,7 @@ invoiceIds (必选，ids 为 SF:签证 SC:留学)<br>
 			"course": "Diploma & Elicos",<br>
 			"startDate": "2020-09-30 00:00:00",<br>
 			"instalMent": "2",<br>
+                        *"nonTuitionFee": 200,<br>
 			"tuitionFee": "6000",<br>
 			"commissionrate": "5%",<br>
 			"commission": "400",<br>
