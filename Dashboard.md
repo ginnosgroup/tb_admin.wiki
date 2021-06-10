@@ -64,3 +64,19 @@ adviserId:顾问编号(可选,默认为当前登录的顾问)<br/>
 pageNum:页码(必填)<br/>
 pageSize:每页显示行数(必填)<br/>
 <br/>
+*24小时未审核订单:<br/>
+`GET``http://localhost:8080/admin/dashboard/NotReviewedServiceOrder`<br/>
+thisMonth:是否是本月 true/false.<br/>
+officialId:文案id<br/>
+<br>
+*24小时未审核订单:<br/>
+`GET``http://localhost:8080/admin/dashboard/caseCount`<br/>
+days: M代表本月,W代表本周,不传代表全部.<br/>
+officialId:(必需)文案id<br/>
+state:状态,OREVIEW:审核中的订单状态;COMPLETE:申请成功<br/>
+<br/>
+
+
+
+
+
