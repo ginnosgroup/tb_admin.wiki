@@ -69,7 +69,7 @@ pageSize:每页显示行数(必填)<br/>
 thisMonth:是否是本月 true/false.<br/>
 officialId:文案id<br/>
 <br>
-*24小时未审核订单:<br/>
+*case数:<br/>
 `GET``http://localhost:8080/admin/dashboard/caseCount`<br/>
 days: M代表本月,W代表本周,不传代表全部.<br/>
 officialId:(必需)文案id<br/>
