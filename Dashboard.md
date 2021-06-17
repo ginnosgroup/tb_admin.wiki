@@ -66,7 +66,7 @@ pageSize:每页显示行数(必填)<br/>
 <br/>
 *24小时未审核订单:<br/>
 `GET``http://localhost:8080/admin/dashboard/NotReviewedServiceOrder`<br/>
-thisMonth:是否是本月 true/false.<br/>
+thisMonth:是否是本月 true/false.不是本月限制20条，是本月没有限制.<br/>
 officialId:文案id<br/>
 <br>
 *case数:<br/>
