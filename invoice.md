@@ -137,6 +137,8 @@ branch:地区 （必填）<br>
 			"bonus": 1,<br>
 			"commissionrate": 1,<br>
 			"commission": 1,<br>
+                        "installmentDueDate": "2021-07-25",<br>
+			"commissionOrderId": 12,<br>
 		},
 		{
 			"id": 1,<br>
@@ -151,6 +153,8 @@ branch:地区 （必填）<br>
 			"bonus": 1,<br>
 			"commissionrate": 1,<br>
 			"commission": 1<br>
+                        "installmentDueDate": "2021-07-25",<br>
+			"commissionOrderId": 12,<br>
 		}<br>
 	],<br>
       "marketing": [<br>
