@@ -233,7 +233,8 @@ invoiceIds (必选，ids 为 SF:签证 SC:留学)<br>
 }<br>
 ### Bill相关<br>
 查询billto 公司<br>
-`GET` `http://localhost:8080/admin/invoice/selectBillTo`
+`GET` `http://localhost:8080/admin/invoice/selectBillTo?`<br>
+name:名称(不必传)<br>
 
 add bill to company<br>
 `POST` `http://localhost:8080/admin/invoice/addBillTo?company=abc&abn=123456&address=nanhu`<br>
@@ -241,6 +242,3 @@ company: 公司名字 （必填）<br>
 abn: abn(必填)<br>
 address: 地址<br>
 
-名称模糊查询<br>
-`GET` `http://localhost:8080/admin_v2.1/invoice/billByName?name=ui`<br>
-name:名称<br>
