@@ -87,17 +87,7 @@ branch:地区名字 （必填）<br>
 add school 选择company <br>
 `GET`  `http://localhost:8080/admin/invoice/selectCompanySC`<br>
 <br>
-
-查询billto 公司<br>
-`GET` `http://localhost:8080/admin/invoice/selectBillTo`
-
-add bill to company<br>
-`POST` `http://localhost:8080/admin/invoice/addBillTo?company=abc&abn=123456&address=nanhu`<br>
-company: 公司名字 （必填）<br>
-abn: abn(必填)<br>
-address: 地址<br>
 <br>
-
 add School Tax invoice  返回数据<br>
 `GET` `http://localhost:8080/admin/invoice/addSchool?company=Compass Education and Migration Pty Ltd&branch=BNE`<br>
 company:公司名字 （必填）<br>
@@ -241,3 +231,16 @@ invoiceIds (必选，ids 为 SF:签证 SC:留学)<br>
 		}<br>
 	]<br>
 }<br>
+### Bill相关<br>
+查询billto 公司<br>
+`GET` `http://localhost:8080/admin/invoice/selectBillTo`
+
+add bill to company<br>
+`POST` `http://localhost:8080/admin/invoice/addBillTo?company=abc&abn=123456&address=nanhu`<br>
+company: 公司名字 （必填）<br>
+abn: abn(必填)<br>
+address: 地址<br>
+
+名称模糊查询<br>
+`GET` `http://localhost:8080/admin_v2.1/invoice/billByName?name=ui`<br>
+name:名称<br>
