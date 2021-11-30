@@ -75,8 +75,17 @@ days: M代表本月,W代表本周,不传代表全部.<br/>
 officialId:(必需)文案id<br/>
 state:状态,OREVIEW:审核中的订单状态;COMPLETE:申请成功<br/>
 <br/>
-
-
-
+<hr/>
+*全澳顾问业绩排名:<br/>
+`GET``http://localhost:8080/admin_v2.1/dashboard/allRegionThisMonthPerformanceRank`<br/>
+<br>
+*上周业绩组成:<br/>
+顾问管理员只返回本地区,超级管理员返回全部地区<br>
+`GET``http://localhost:8080/admin_v2.1/dashboard/lastWeekPerformance`<br/>
+<br>
+*本月业绩组成:<br/>
+顾问管理员只返回本地区,超级管理员返回全部地区<br>
+`GET``http://localhost:8080/admin_v2.1/dashboard/thisMonthPerformance`<br/>
+<br>
 
 
