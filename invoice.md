@@ -112,7 +112,7 @@ branch:地区 （必填）<br>
 	"accountno": "333333",<br>
 	"state": "NORMAL",<br>
 	"branch": "SYD",<br>
-        "commissionOrderTempId":111,(不必传,提前扣拥留学没创建佣金订单时创建发票的时候传)<br>
+        "commissionOrderTempId":"111",(不必传,提前扣拥留学没创建佣金订单时创建发票的时候传)<br>
 	"idList": "1,2,3",<br>
 	"normal": [<br>
 		{<br>
