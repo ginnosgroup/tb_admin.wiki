@@ -117,16 +117,16 @@ SUPER显示全澳排名<br/>
 顾问显示自己全年业绩总和<br/>
 顾问管理员显示管理区全年业绩总和<br/>
 SUPER显示全澳全年业绩总和<br/>
-<br>
-*顾问管理员自己的客户总数:<br/>
+<br/>
+*顾问管理员自己的客户总数/superad返回所有客户总数:<br/>
 `GET``http://localhost:8080/admin_v2.1/dashboard/countUser`<br/>
-user/count 接口：顾问管理员返回本地区所有顾问下的所有客户总和/顾问返回自己的客户总数
-<br>
-*顾问管理员管理区域下所有顾问的本月新增客户数总数:<br/>
+user/count 接口：顾问管理员返回本地区所有顾问下的所有客户总和/顾问返回自己的客户总数<br/>
+<br/>
+*顾问管理员管理区域下所有顾问的本月新增客户数总数/superad返回本月所有顾问新增客户总数:<br/>
 `GET``http://localhost:8080/admin_v2.1/dashboard/countMonth`<br/>
-/user/countMonth 是返回顾问或者顾问管理员自己本月新客户
-<br>
-*顾问管理员地区下所有顾问的本月预收业绩:<br/>
+/user/countMonth 是返回顾问或者顾问管理员自己本月新客户<br/>
+<br/>
+*顾问管理员地区下所有顾问的本月预收业绩/superad返回所有顾问本月预收业绩:<br/>
 `GET``http://localhost:8080/admin_v2.1/dashboard/getMonthExpectAmount2`<br/>
-/dashboard/getMonthExpectAmount 返回顾问管理员/顾问自己的本月预收业绩
-<br>
+/dashboard/getMonthExpectAmount 返回顾问管理员/顾问自己的本月预收业绩<br/>
+<br/>
