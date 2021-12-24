@@ -79,7 +79,7 @@ state:状态,OREVIEW:审核中的订单状态;COMPLETE:申请成功<br/>
 *全澳本月顾问业绩排名:<br/>
 `GET``http://localhost:8080/admin_v2.1/dashboard/thisMonthPerformanceRank`<br/>
 <br>
-*全澳本月顾问业绩排名:<br/>
+*本地区/全澳本月顾问业绩排名:<br/>
 `GET``http://localhost:8080/admin_v2.1/dashboard/thisMonthPerformanceRankDiffAp`<br/>
 顾问显示自己的区域的排名<br/>
 顾问管理员显示管理区域的排名<br/>
@@ -106,7 +106,7 @@ SUPER显示全澳本月业绩<br/>
 *全澳全年累计业绩排名:<br/>
 `GET``http://localhost:8080/admin_v2.1/dashboard/allYearPerformanceRank`<br/>
 <br>
-*全澳全年累计业绩排名:<br/>
+*本地区/全澳全年累计业绩排名:<br/>
 `GET``http://localhost:8080/admin_v2.1/dashboard/allYearPerformanceRankDiffAp`<br/>
 顾问显示自己的区域的排名<br/>
 顾问管理员显示管理区域的排名<br/>
