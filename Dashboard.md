@@ -153,3 +153,15 @@ user/count 接口：顾问管理员返回本地区所有顾问下的所有客户
 留学(提前扣佣)待申请月奖金额:<br/>
 `GET``http://localhost:8080/admin_v2.1/dashboard/getCommissionOrderSettleUnassignedBonusAmount`<br/>
 <br/>
+签证待申请月奖统计:<br/>
+`GET``http://localhost:8080/admin_v2.1/dashboard/summaryVisaUnassignedBonusAmount`<br/>
+<br/>
+留学待申请月奖统计:<br/>
+`GET``http://localhost:8080/admin_v2.1/dashboard/summaryCommissionOrderUnassignedBonusAmount`<br/>
+<br/>
+留学(追要)待申请月奖统计:<br/>
+`GET``http://localhost:8080/admin_v2.1/dashboard/summaryCommissionOrderDZYUnassignedBonusAmount`<br/>
+<br/>
+留学(提前扣佣)待申请月奖统计:<br/>
+`GET``http://localhost:8080/admin_v2.1/dashboard/summaryCommissionOrderSettleUnassignedBonusAmount`<br/>
+<br/>
