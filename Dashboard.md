@@ -138,3 +138,18 @@ user/count 接口：顾问管理员返回本地区所有顾问下的所有客户
 `GET``http://localhost:8080/admin_v2.1/dashboard/getMonthExpectAmount2`<br/>
 /dashboard/getMonthExpectAmount 返回顾问管理员/顾问自己的本月预收业绩<br/>
 <br/>
+<hr/>
+<h3>财务dashboard</h3>
+<br/>
+签证待申请月奖金额:<br/>
+`GET``http://localhost:8080/admin_v2.1/dashboard/getVisaUnassignedBonusAmount`<br/>
+<br/>
+留学待申请月奖金额:<br/>
+`GET``http://localhost:8080/admin_v2.1/dashboard/getCommissionOrderUnassignedBonusAmount`<br/>
+<br/>
+留学(追要)待申请月奖金额:<br/>
+`GET``http://localhost:8080/admin_v2.1/dashboard/getCommissionOrderDZYUnassignedBonusAmount`<br/>
+<br/>
+留学(提前扣佣)待申请月奖金额:<br/>
+`GET``http://localhost:8080/admin_v2.1/dashboard/getCommissionOrderSettleUnassignedBonusAmount`<br/>
+<br/>
