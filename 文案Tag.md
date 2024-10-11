@@ -12,6 +12,9 @@ colour:颜色编码<br/>
 <br/>
 查询列表:<br/>
 `http://45.77.232.197:8080/admin/officialTag/list`<br/>
+name:文案名字<br/>
+*regionId:文案地区id<br/>
+*gradeId:文案等级id<br/>
 <br/>
 删除文案Tag:<br/>
 `http://45.77.232.197:8080/admin/officialTag/deleteOfficialTag?id=1`<br/>
